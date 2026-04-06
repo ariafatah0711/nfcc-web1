@@ -1,0 +1,66 @@
+years:
+  - year: 2026
+    members:
+      - name: Ahmad Rizky
+        role: President
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=ahmad
+      - name: Farah Nurul
+        role: Vice President
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=farah
+      - name: Budi Santoso
+        role: Secretary
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=budi
+      - name: Diana Putri
+        role: Treasurer
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=diana
+      - name: Eko Prasetyo
+        role: CTF Division Lead
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=eko
+      - name: Gita Maharani
+        role: Research Division Lead
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=gita
+      - name: Hadi Kusuma
+        role: Training Division Lead
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=hadi
+      - name: Indah Sari
+        role: Public Relations
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=indah
+
+  - year: 2025
+    members:
+      - name: Joko Widodo
+        role: President
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=joko
+      - name: Kartika Dewi
+        role: Vice President
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=kartika
+      - name: Lukman Hakim
+        role: Secretary
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=lukman
+      - name: Mega Putri
+        role: Treasurer
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=mega
+      - name: Nanda Pratama
+        role: CTF Division Lead
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=nanda
+      - name: Olivia Sari
+        role: Research Division Lead
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=olivia
+
+  - year: 2024
+    members:
+      - name: Putra Ramadhan
+        role: President
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=putra
+      - name: Qori Amalia
+        role: Vice President
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=qori
+      - name: Reza Firmansyah
+        role: Secretary
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=reza
+      - name: Sinta Dewi
+        role: Treasurer
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=sinta
+      - name: Taufik Hidayat
+        role: CTF Division Lead
+        photo: https://api.dicebear.com/9.x/avataaars/svg?seed=taufik

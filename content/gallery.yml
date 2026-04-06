@@ -1,0 +1,79 @@
+events:
+  - CTF Competition
+  - Workshop
+  - Seminar
+  - Bootcamp
+  - Social Event
+
+items:
+  - id: "1"
+    title: National CTF Finals 2026
+    image: https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=400&fit=crop
+    year: 2026
+    event: CTF Competition
+
+  - id: "2"
+    title: Web Exploitation Workshop
+    image: https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop
+    year: 2026
+    event: Workshop
+
+  - id: "3"
+    title: Cybersecurity Seminar with Industry Experts
+    image: https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop
+    year: 2026
+    event: Seminar
+
+  - id: "4"
+    title: Penetration Testing Bootcamp
+    image: https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&h=400&fit=crop
+    year: 2026
+    event: Bootcamp
+
+  - id: "5"
+    title: NFCC Annual Gathering
+    image: https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&h=400&fit=crop
+    year: 2026
+    event: Social Event
+
+  - id: "6"
+    title: Regional CTF Championship 2025
+    image: https://images.unsplash.com/photo-1563206767-5b18f218e8de?w=600&h=400&fit=crop
+    year: 2025
+    event: CTF Competition
+
+  - id: "7"
+    title: Malware Analysis Workshop
+    image: https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=400&fit=crop
+    year: 2025
+    event: Workshop
+
+  - id: "8"
+    title: Bug Bounty Seminar
+    image: https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&h=400&fit=crop
+    year: 2025
+    event: Seminar
+
+  - id: "9"
+    title: OSINT Training Bootcamp
+    image: https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop
+    year: 2025
+    event: Bootcamp
+
+  - id: "10"
+    title: Capture The Flag 2024 Finals
+    image: https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?w=600&h=400&fit=crop
+    year: 2024
+    event: CTF Competition
+
+  - id: "11"
+    title: Network Security Workshop
+    image: https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop
+    year: 2024
+    event: Workshop
+
+  - id: "12"
+    title: NFCC Inauguration 2024
+    image: https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&h=400&fit=crop
+    year: 2024
+    event: Social Event
